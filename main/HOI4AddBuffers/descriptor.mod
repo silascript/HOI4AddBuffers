@@ -1,6 +1,6 @@
-version="9.0"
+version="10.0"
 tags={
 	"Utilities"
 }
 name="HOI4AddBuffers"
-supported_version="1.19.*"
+supported_version="1.20.*"
